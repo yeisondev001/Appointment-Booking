@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/reportescss.css">
+  <link rel="shortcut icon" href="img/AdminFavicon.gif" type="image/gif">
+  <title>Panel de Administración - Reservas</title>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header-left">
+      <span class="logo">🛎️</span>
+      <h1>Panel Admin - Gestión de Reservas</h1>
+    </div>
+    <button class="btn-regresar" onclick="window.location.href='admin.html'">↩️ Regresar</button>
+    <button class="btn-logout" onclick="logout()">🚪 Cerrar sesión</button>
+
+  </header>
+
+  <!-- ===== Filtros ===== -->
+  <section class="card filtros">
+    <h2>Filtrar Reservas 🔍</h2>
+    <form id="formFiltros" onsubmit="event.preventDefault(); cargarReservas();">
+      <div class="form-group">
+        <label for="fechaFiltro">📅 Fecha:</label>
+        <input type="date" id="fechaFiltro">
+      </div>
+      <div class="form-group">
+        <label for="usuarioFiltro">👤 ID Usuario:</label>
+        <input type="text" id="usuarioFiltro" placeholder="Ej: 123">
+      </div>
+      <button type="submit" class="btn-search">🔎 Buscar</button>
+    </form>
+  </section>
+
+  <!-- ===== Tabla de Reservas ===== -->
+  <section class="card reservas">
+    <h2>Reservas Registradas 📋</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Usuario</th>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th>Fecha</th>
+          <th>Hora</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaReservas">
+        <tr>
+          <td colspan="8" class="loading">⏳ Cargando reservas...</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ===== Mensajes ===== -->
+  <div id="message"></div>
+
+  <script src="js/adminreporte.js"></script>
+</body>
+</html>

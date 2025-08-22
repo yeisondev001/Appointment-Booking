@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - ReservaFlow</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="shortcut icon" href="img/AdminFavicon.gif" type="image/gif">
+</head>
+<body>
+  <div class="header">
+    <h1>🛠️ Panel Administrador</h1>
+    <div>
+      <button class="btn-warning" onclick="window.location.href='admin-reportes.html'">📊 Ver Reportes</button>
+      <button class="btn-danger" onclick="logout()">🚪 Cerrar Sesión</button>
+    </div>
+  </div>
+  
+  <div class="card">
+    <h3>⚙️ Configuración de Turnos</h3>
+    <input type="date" id="fecha" required>
+    <select id="turno" onchange="actualizarHoras()">
+      <option value="Matutino">🌅 Turno Matutino</option>
+      <option value="Vespertino">🌇 Turno Vespertino</option>
+    </select>
+    <div class="form-grid">
+      <input type="time" id="horaInicio" value="08:00" placeholder="⏰ Hora inicio">
+      <input type="time" id="horaFin" value="12:00" placeholder="⏰ Hora fin">
+      <input type="number" id="duracion" value="30" min="5" placeholder="⏳ Duración (minutos)">
+      <input type="number" id="estaciones" value="5" min="1" placeholder="🔢 N° Estaciones">
+    </div>
+    <div style="margin-top: 15px;">
+      <button class="btn-success" onclick="guardarConfig()">💾 Guardar Configuración</button>
+      <button class="btn-warning" onclick="generarSlots()">⚡ Generar Slots</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📋 Slots del Sistema</h3>
+    <button onclick="verSlots()">👀 Ver Slots del Día</button>
+    <div id="slotsContainer" class="slots-grid"></div>
+  </div>
+
+  <div id="message"></div>
+
+  <script src="js/admin.js"></script>
+
+</body>
+</html>

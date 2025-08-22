@@ -1,0 +1,235 @@
+/* ===== Reset básico ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Fondo y centrado ===== */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* ===== Contenedor del login ===== */
+#login-container {
+    background-color: #fff;
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+    width: 380px;
+    max-width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+/* ===== Header ===== */
+#login-container header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#login-container header h1 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+#login-container header p {
+    font-size: 15px;
+    color: #555;
+}
+
+/* ===== Mensajes ===== */
+#message .message {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    text-align: center;
+}
+
+#message .message.error {
+    background-color: #ffe5e5;
+    color: #d8000c;
+}
+
+#message .message.success {
+    background-color: #e6ffea;
+    color: #007700;
+}
+
+/* ===== Inputs ===== */
+.input-group {
+    margin-bottom: 20px;
+    width: 100%;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #444;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: all 0.3s ease-in-out;
+}
+
+.input-group input:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 10px rgba(106, 17, 203, 0.3);
+}
+
+/* ===== Campo Nombre (solo en registro) ===== */
+#nombre {
+    animation: fadeSlide 0.6s ease;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#nombre label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #6a11cb;
+}
+
+#nombre input {
+    border: 2px solid #6a11cb;
+    background: #f9f6ff;
+    font-weight: 500;
+    color: #333;
+}
+
+#nombre input:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 12px rgba(37, 117, 252, 0.3);
+    background: #fff;
+}
+
+/* ===== Animación entrada ===== */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Checkbox ===== */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+    width: 100%;
+    font-size: 14px;
+    color: #333;
+}
+
+.checkbox-container input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    accent-color: #6a11cb;
+    cursor: pointer;
+}
+
+.checkbox-container label {
+    cursor: pointer;
+    user-select: none;
+}
+
+/* ===== Botones ===== */
+#loginButton,
+#toggleRegister,
+#demoButtons button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+#loginButton {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+}
+
+#loginButton:hover {
+    background: linear-gradient(135deg, #5a0fb8, #1e5edb);
+}
+
+#toggleRegister {
+    background-color: transparent;
+    color: #6a11cb;
+    border: 2px solid #6a11cb;
+}
+
+#toggleRegister:hover {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+}
+
+#demoButtons {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#demoButtons button {
+    flex: 1;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    color: #fff;
+    font-weight: 500;
+}
+
+#demoButtons button:hover {
+    background: linear-gradient(135deg, #e76a45, #fca66b);
+}
+
+/* ===== Footer ===== */
+#login-container footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #999;
+}
+
+/* ===== Ocultar elementos ===== */
+.hidden {
+    display: none;
+}
+
+/* ===== Animaciones suaves ===== */
+#login-container,
+.input-group input,
+button {
+    transition: all 0.3s ease-in-out;
+}

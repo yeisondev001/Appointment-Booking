@@ -1,0 +1,212 @@
+/* ===== Reset básico ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #f0f4f8, #d9e2ec);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fddb;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-left .logo {
+  font-size: 28px;
+}
+
+.header h1 {
+  font-size: 20px;
+  color: #102a43;
+}
+
+.btn-logout {
+  background: #ff6b6b;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-logout:hover {
+  background: #e55a5a;
+}
+
+/* ===== Card ===== */
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #334e68;
+  margin-bottom: 15px;
+}
+
+/* ===== Form filtros ===== */
+.filtros .form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.filtros label {
+  margin-bottom: 4px;
+  color: #243b53;
+  font-weight: 500;
+}
+
+.filtros input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #bcccdc;
+}
+
+.filtros .btn-search {
+  background: #4f8ef7;
+  color: #fff;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: all 0.3s;
+}
+
+.filtros .btn-search:hover {
+  background: #3570d1;
+}
+
+/* ===== Tabla ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  padding: 12px 10px;
+  border: 1px solid #d9e2ec;
+  text-align: center;
+  font-size: 14px;
+}
+
+table th {
+  background: #f1f5f9;
+  color: #334e68;
+}
+
+.loading {
+  color: #627d98;
+  font-style: italic;
+}
+
+/* ===== Estados ===== */
+.estado {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.estado-pendiente { background: #fff3cd; color: #856404; }
+.estado-confirmada { background: #d4edda; color: #155724; }
+.estado-cancelada { background: #f8d7da; color: #721c24; }
+.estado-completada { background: #cce5ff; color: #004085; }
+
+/* ===== Mensajes ===== */
+#message .message {
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+/* ===== Estilo único para el botón "Regresar" ===== */
+.btn-regresar {
+  background: #4caf50; /* Verde */
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: right;
+  transition: all 0.3s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* Espacio entre el icono y el texto */
+}
+
+/* Efecto al pasar el mouse (hover) */
+.btn-regresar:hover {
+  background: #45a049; /* Verde más oscuro */
+  transform: scale(1.05); /* Le da un pequeño zoom */
+}
+
+/* Efecto al hacer clic (active) */
+.btn-regresar:active {
+  background: #388e3c; /* Verde aún más oscuro */
+  transform: scale(0.98); /* Hace que se contraiga ligeramente */
+}
+
+/* Agrega una animación suave cuando el botón se carga */
+.btn-regresar {
+  animation: aparecer 1s ease-out forwards;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ===== Responsive (para pantallas pequeñas) ===== */
+@media(max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Ajustes para el botón en pantallas pequeñas */
+  .btn-regresar {
+    width: 100%; /* Asegura que el botón ocupe todo el ancho disponible en pantallas pequeñas */
+    font-size: 10px;
+  }
+}

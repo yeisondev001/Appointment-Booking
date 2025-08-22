@@ -1,0 +1,677 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\servicios\\applogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\servicios\\applogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\servicios\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\servicios\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|c:\\users\\dell_laptop\\downloads\\pr\\proyecto final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|solutionrelative:proyecto final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\interfaces\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\interfaces\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\servicios\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\servicios\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\persistencia\\repositorios\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\persistencia\\repositorios\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\persistencia\\repositorios\\slotrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\persistencia\\repositorios\\slotrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\persistencia\\repositorios\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\persistencia\\repositorios\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\persistencia\\repositorios\\configuracionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\persistencia\\repositorios\\configuracionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\persistencia\\repositorios\\citarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\persistencia\\repositorios\\citarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\persistencia\\logging\\applogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\persistencia\\logging\\applogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|c:\\users\\dell_laptop\\downloads\\pr\\infraestructura\\persistencia\\contexto\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F23320D-0D8F-447E-BDF4-4EABAE08489E}|Infraestructura\\Infraestructura.csproj|solutionrelative:infraestructura\\persistencia\\contexto\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\interfaces\\islotrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\interfaces\\islotrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\interfaces\\icitarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\interfaces\\icitarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\entidades\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\entidades\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\entidades\\logentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\entidades\\logentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\entidades\\configuracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\entidades\\configuracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\entidades\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\entidades\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\servicios\\configuracionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\servicios\\configuracionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\servicios\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\servicios\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\interfaces\\iconfiguracionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\interfaces\\iconfiguracionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\interfaces\\iapplogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\interfaces\\iapplogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\dtos\\slotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\dtos\\slotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\dtos\\reservarequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\dtos\\reservarequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\dtos\\registrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\dtos\\registrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\dtos\\configdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\dtos\\configdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|c:\\users\\dell_laptop\\downloads\\pr\\dominio\\interfaces\\iconfiguracionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E35AE515-12E3-4441-8E83-B3E09E5FEB74}|Dominio\\Dominio.csproj|solutionrelative:dominio\\interfaces\\iconfiguracionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|c:\\users\\dell_laptop\\downloads\\pr\\proyecto final\\controllers\\slotscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|solutionrelative:proyecto final\\controllers\\slotscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|c:\\users\\dell_laptop\\downloads\\pr\\proyecto final\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|solutionrelative:proyecto final\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|c:\\users\\dell_laptop\\downloads\\pr\\proyecto final\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|solutionrelative:proyecto final\\controllers\\configcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|c:\\users\\dell_laptop\\downloads\\pr\\proyecto final\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|solutionrelative:proyecto final\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|c:\\users\\dell_laptop\\downloads\\pr\\proyecto final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0DE44B14-6D85-4A9A-BBDA-B89FA52D0834}|Proyecto Final\\Proyecto Final.csproj|solutionrelative:proyecto final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|c:\\users\\dell_laptop\\downloads\\pr\\aplicacion\\aplicacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{63F84AF9-5B0E-41F1-9823-18BFB58BAF46}|Aplicacion\\Aplicacion.csproj|solutionrelative:aplicacion\\aplicacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Servicios\\ReservationService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Servicios\\ReservationService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Servicios\\ReservationService.cs",
+              "RelativeToolTip": "Aplicacion\\Servicios\\ReservationService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:33:44.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto Final\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Program.cs",
+              "RelativeToolTip": "Proyecto Final\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAASwC4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T17:39:14.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfiguracionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\ConfiguracionRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Persistencia\\Repositorios\\ConfiguracionRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\ConfiguracionRepository.cs",
+              "RelativeToolTip": "Infraestructura\\Persistencia\\Repositorios\\ConfiguracionRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:42:54.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Servicios\\TokenService.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Servicios\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Servicios\\TokenService.cs",
+              "RelativeToolTip": "Infraestructura\\Servicios\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T06:48:16.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Servicios\\AppLogger.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Servicios\\AppLogger.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Servicios\\AppLogger.cs",
+              "RelativeToolTip": "Infraestructura\\Servicios\\AppLogger.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T07:03:29.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IReservationService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Interfaces\\IReservationService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IReservationService.cs",
+              "RelativeToolTip": "Aplicacion\\Interfaces\\IReservationService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:08:09.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Logging\\AppLogger.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Persistencia\\Logging\\AppLogger.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Logging\\AppLogger.cs",
+              "RelativeToolTip": "Infraestructura\\Persistencia\\Logging\\AppLogger.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:45:58.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CitaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\CitaRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Persistencia\\Repositorios\\CitaRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\CitaRepository.cs",
+              "RelativeToolTip": "Infraestructura\\Persistencia\\Repositorios\\CitaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:44:42.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Persistencia\\Repositorios\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\UsuarioRepository.cs",
+              "RelativeToolTip": "Infraestructura\\Persistencia\\Repositorios\\UsuarioRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:42:27.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SlotRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\SlotRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Persistencia\\Repositorios\\SlotRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\SlotRepository.cs",
+              "RelativeToolTip": "Infraestructura\\Persistencia\\Repositorios\\SlotRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:44:18.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Persistencia\\Repositorios\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Repositorios\\GenericRepository.cs",
+              "RelativeToolTip": "Infraestructura\\Persistencia\\Repositorios\\GenericRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowBgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:40:42.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Contexto\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infraestructura\\Persistencia\\Contexto\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Infraestructura\\Persistencia\\Contexto\\AppDbContext.cs",
+              "RelativeToolTip": "Infraestructura\\Persistencia\\Contexto\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:38:38.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Dominio\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "Dominio\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:19:22.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ISlotRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\ISlotRepository.cs",
+              "RelativeDocumentMoniker": "Dominio\\Interfaces\\ISlotRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\ISlotRepository.cs",
+              "RelativeToolTip": "Dominio\\Interfaces\\ISlotRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:21:16.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Dominio\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "Dominio\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:18:21.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICitaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\ICitaRepository.cs",
+              "RelativeDocumentMoniker": "Dominio\\Interfaces\\ICitaRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\ICitaRepository.cs",
+              "RelativeToolTip": "Dominio\\Interfaces\\ICitaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:42:49.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "Dominio\\Entidades\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Usuario.cs",
+              "RelativeToolTip": "Dominio\\Entidades\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:00:54.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Slot.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Slot.cs",
+              "RelativeDocumentMoniker": "Dominio\\Entidades\\Slot.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Slot.cs",
+              "RelativeToolTip": "Dominio\\Entidades\\Slot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:02:14.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LogEntry.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\LogEntry.cs",
+              "RelativeDocumentMoniker": "Dominio\\Entidades\\LogEntry.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\LogEntry.cs",
+              "RelativeToolTip": "Dominio\\Entidades\\LogEntry.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:04:18.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Configuracion.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Configuracion.cs",
+              "RelativeDocumentMoniker": "Dominio\\Entidades\\Configuracion.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Configuracion.cs",
+              "RelativeToolTip": "Dominio\\Entidades\\Configuracion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:01:29.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Cita.cs",
+              "RelativeDocumentMoniker": "Dominio\\Entidades\\Cita.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Entidades\\Cita.cs",
+              "RelativeToolTip": "Dominio\\Entidades\\Cita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:03:48.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ConfiguracionService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Servicios\\ConfiguracionService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Servicios\\ConfiguracionService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Servicios\\ConfiguracionService.cs",
+              "RelativeToolTip": "Aplicacion\\Servicios\\ConfiguracionService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:32:55.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Servicios\\AuthService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Servicios\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Servicios\\AuthService.cs",
+              "RelativeToolTip": "Aplicacion\\Servicios\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:09:31.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "Aplicacion\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:08:41.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IConfiguracionService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IConfiguracionService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Interfaces\\IConfiguracionService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IConfiguracionService.cs",
+              "RelativeToolTip": "Aplicacion\\Interfaces\\IConfiguracionService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:07:46.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Aplicacion\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:07:12.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAppLogger.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IAppLogger.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\Interfaces\\IAppLogger.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Interfaces\\IAppLogger.cs",
+              "RelativeToolTip": "Aplicacion\\Interfaces\\IAppLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:08:58.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SlotDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\SlotDto.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\DTOs\\SlotDto.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\SlotDto.cs",
+              "RelativeToolTip": "Aplicacion\\DTOs\\SlotDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:06:21.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReservaRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\ReservaRequestDto.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\DTOs\\ReservaRequestDto.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\ReservaRequestDto.cs",
+              "RelativeToolTip": "Aplicacion\\DTOs\\ReservaRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:05:46.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegistroDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\RegistroDto.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\DTOs\\RegistroDto.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\RegistroDto.cs",
+              "RelativeToolTip": "Aplicacion\\DTOs\\RegistroDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:03:09.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Aplicacion\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:04:05.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ConfigDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\ConfigDto.cs",
+              "RelativeDocumentMoniker": "Aplicacion\\DTOs\\ConfigDto.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\DTOs\\ConfigDto.cs",
+              "RelativeToolTip": "Aplicacion\\DTOs\\ConfigDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T02:05:06.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IConfiguracionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\IConfiguracionRepository.cs",
+              "RelativeDocumentMoniker": "Dominio\\Interfaces\\IConfiguracionRepository.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Dominio\\Interfaces\\IConfiguracionRepository.cs",
+              "RelativeToolTip": "Dominio\\Interfaces\\IConfiguracionRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T19:20:03.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SlotsController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\SlotsController.cs",
+              "RelativeDocumentMoniker": "Proyecto Final\\Controllers\\SlotsController.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\SlotsController.cs",
+              "RelativeToolTip": "Proyecto Final\\Controllers\\SlotsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:54:54.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "Proyecto Final\\Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "Proyecto Final\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:55:23.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ConfigController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\ConfigController.cs",
+              "RelativeDocumentMoniker": "Proyecto Final\\Controllers\\ConfigController.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\ConfigController.cs",
+              "RelativeToolTip": "Proyecto Final\\Controllers\\ConfigController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:54:05.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Proyecto Final\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Proyecto Final\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwBUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T03:53:02.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\appsettings.json",
+              "RelativeDocumentMoniker": "Proyecto Final\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Proyecto Final\\appsettings.json",
+              "RelativeToolTip": "Proyecto Final\\appsettings.json",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-17T04:09:19.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Aplicacion.csproj",
+              "DocumentMoniker": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Aplicacion.csproj",
+              "RelativeDocumentMoniker": "Aplicacion\\Aplicacion.csproj",
+              "ToolTip": "C:\\Users\\Dell_Laptop\\Downloads\\pr\\Aplicacion\\Aplicacion.csproj",
+              "RelativeToolTip": "Aplicacion\\Aplicacion.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T17:20:37.577Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/user.css">
+  <link rel="icon" href="img/usuarioFavicon.png" type="image/png">
+  <title>Reservas - Usuario</title>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header-left">
+      <span class="logo">📅</span>
+      <h1>Mi Agenda de Citas</h1>
+    </div>
+    <button class="btn-logout" onclick="logout()">🚪 Cerrar Sesión</button>
+  </header>
+
+  <main class="main-container">
+
+    <!-- ===== Selección de fecha con calendario ===== -->
+    <section class="card calendario">
+      <h2>Selecciona una Fecha</h2>
+      <div class="calendar-controls">
+        <input type="date" id="fechaSeleccionada">
+        <button class="btn-primary" onclick="cargarHorarios()">🔍 Ver Horarios</button>
+      </div>
+      <div id="fechasContainer" class="fechas-container">
+        <p style="text-align:center; color:#666;">O usa el calendario para elegir la fecha</p>
+      </div>
+    </section>
+
+    <!-- ===== Horarios disponibles ===== -->
+    <section class="card horarios">
+      <h2>Horarios Disponibles</h2>
+      <div id="horariosContainer" class="horarios-container">
+        <p style="text-align:center; color:#666;">Selecciona una fecha para ver horarios</p>
+      </div>
+    </section>
+
+    <!-- ===== Mis reservas ===== -->
+    <section class="card mis-reservas">
+      <h2>Mis Reservas</h2>
+      <p style="color:#555; font-size:14px; margin-bottom:10px;">
+        Aquí puedes ver todas tus reservas activas y cancelarlas si lo deseas.
+      </p>
+      <div id="reservasContainer">
+        <p style="text-align:center; color:#666;">Cargando tus reservas...</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Mensajes ===== -->
+  <div id="message"></div>
+
+  <script src="js/user.js"></script>
+</body>
+</html>

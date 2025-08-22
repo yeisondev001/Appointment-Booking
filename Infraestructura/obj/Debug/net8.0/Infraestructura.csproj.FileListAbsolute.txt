@@ -1,0 +1,34 @@
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\bin\Debug\net8.0\Infraestructura.deps.json
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\bin\Debug\net8.0\Infraestructura.dll
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\bin\Debug\net8.0\Infraestructura.pdb
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\bin\Debug\net8.0\Aplicacion.dll
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\bin\Debug\net8.0\Dominio.dll
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\bin\Debug\net8.0\Aplicacion.pdb
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\bin\Debug\net8.0\Dominio.pdb
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraestructura.csproj.AssemblyReference.cache
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraestructura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraestructura.AssemblyInfoInputs.cache
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraestructura.AssemblyInfo.cs
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraestructura.csproj.CoreCompileInputs.cache
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraest.8F2C356E.Up2Date
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraestructura.dll
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\refint\Infraestructura.dll
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\Infraestructura.pdb
+C:\Users\darli\Downloads\Proyecto Final\Infraestructura\obj\Debug\net8.0\ref\Infraestructura.dll
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\bin\Debug\net8.0\Infraestructura.deps.json
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\bin\Debug\net8.0\Infraestructura.dll
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\bin\Debug\net8.0\Infraestructura.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\bin\Debug\net8.0\Aplicacion.dll
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\bin\Debug\net8.0\Dominio.dll
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\bin\Debug\net8.0\Aplicacion.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\bin\Debug\net8.0\Dominio.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraestructura.csproj.AssemblyReference.cache
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraestructura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraestructura.AssemblyInfoInputs.cache
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraestructura.AssemblyInfo.cs
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraestructura.csproj.CoreCompileInputs.cache
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraest.8F2C356E.Up2Date
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraestructura.dll
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\refint\Infraestructura.dll
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\Infraestructura.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Infraestructura\obj\Debug\net8.0\ref\Infraestructura.dll

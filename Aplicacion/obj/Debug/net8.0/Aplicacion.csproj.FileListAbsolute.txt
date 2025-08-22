@@ -1,0 +1,30 @@
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\bin\Debug\net8.0\Aplicacion.deps.json
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\bin\Debug\net8.0\Aplicacion.dll
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\bin\Debug\net8.0\Aplicacion.pdb
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\bin\Debug\net8.0\Dominio.dll
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\bin\Debug\net8.0\Dominio.pdb
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.csproj.AssemblyReference.cache
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.AssemblyInfoInputs.cache
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.AssemblyInfo.cs
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.csproj.CoreCompileInputs.cache
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.csproj.Up2Date
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.dll
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\refint\Aplicacion.dll
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\Aplicacion.pdb
+C:\Users\darli\Downloads\Proyecto Final\Aplicacion\obj\Debug\net8.0\ref\Aplicacion.dll
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\bin\Debug\net8.0\Aplicacion.deps.json
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\bin\Debug\net8.0\Aplicacion.dll
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\bin\Debug\net8.0\Aplicacion.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\bin\Debug\net8.0\Dominio.dll
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\bin\Debug\net8.0\Dominio.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.csproj.AssemblyReference.cache
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.AssemblyInfoInputs.cache
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.AssemblyInfo.cs
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.csproj.CoreCompileInputs.cache
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.csproj.Up2Date
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.dll
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\refint\Aplicacion.dll
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\Aplicacion.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Aplicacion\obj\Debug\net8.0\ref\Aplicacion.dll

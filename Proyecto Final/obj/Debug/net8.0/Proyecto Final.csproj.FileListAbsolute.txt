@@ -1,0 +1,177 @@
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.csproj.AssemblyReference.cache
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.AssemblyInfoInputs.cache
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.AssemblyInfo.cs
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.csproj.CoreCompileInputs.cache
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\appsettings.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Proyecto Final.staticwebassets.endpoints.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Proyecto Final.exe
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Proyecto Final.deps.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Proyecto Final.runtimeconfig.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Proyecto Final.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Proyecto Final.pdb
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Aplicacion.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Dominio.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Infraestructura.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Aplicacion.pdb
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Dominio.pdb
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Infraestructura.pdb
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\scopedcss\bundle\Proyecto Final.styles.css
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.Proyecto Final.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.Proyecto Final.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.build.Proyecto Final.props
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Proyecto Final.props
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Proyecto Final.props
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto.334F53BF.Up2Date
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\refint\Proyecto Final.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.pdb
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\Proyecto Final.genruntimeconfig.cache
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\obj\Debug\net8.0\ref\Proyecto Final.dll
+C:\Users\darli\Downloads\Proyecto Final\Proyecto Final\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\appsettings.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Proyecto Final.staticwebassets.endpoints.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Proyecto Final.exe
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Proyecto Final.deps.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Proyecto Final.runtimeconfig.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Proyecto Final.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Proyecto Final.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Aplicacion.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Dominio.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Infraestructura.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Aplicacion.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Dominio.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\bin\Debug\net8.0\Infraestructura.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.csproj.AssemblyReference.cache
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.AssemblyInfoInputs.cache
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.AssemblyInfo.cs
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.csproj.CoreCompileInputs.cache
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\scopedcss\bundle\Proyecto Final.styles.css
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.Proyecto Final.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.Proyecto Final.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.build.Proyecto Final.props
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Proyecto Final.props
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Proyecto Final.props
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto.334F53BF.Up2Date
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\refint\Proyecto Final.dll
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.pdb
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\Proyecto Final.genruntimeconfig.cache
+C:\Users\Dell_Laptop\Downloads\pr\Proyecto Final\obj\Debug\net8.0\ref\Proyecto Final.dll
